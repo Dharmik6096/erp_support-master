@@ -183,7 +183,7 @@ class TblOrganisationMaster extends \app\models\ChildModel {
             $orWhere['parent_code_1'] = $branch;
         }
         if ($rlsFlag) {
-            $where['org_master_code'] = $this->getUserParentChildOrg();
+     //     $where['org_master_code'] = $this->getUserParentChildOrg();
         }
         $company = $this->find()
                 ->select(['org_master_code', 'organisation_name'])
