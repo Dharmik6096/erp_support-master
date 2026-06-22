@@ -1,0 +1,36 @@
+vendor/kartik-v/yii2-dynagrid/.github/
+vendor/kartik-v/yii2-widget-select2/.github/
+# phpstorm project files
+.idea
+# netbeans project files
+nbproject
+# zend studio for eclipse project files
+.buildpath
+.project
+.settings
+assets/**
+config/db.php
+vendor/demogorgorn/yii2-ajax-submit-button/.git/
+web/images/**
+vendor/ruskid/yii2-csv-importer/.git/
+vendor/demogorgorn/yii2-ajax-submit-button/.git/
+vendor/kartik-v/yii2-dialog/.git/
+vendor/kartik-v/yii2-dynagrid/.git/
+vendor/kartik-v/yii2-grid/.git/
+vendor/kartik-v/yii2-krajee-base/.git/
+vendor/kartik-v/yii2-mpdf/.git/
+vendor/kartik-v/yii2-widget-activeform/.git/
+vendor/kartik-v/yii2-widget-depdrop/.git/
+vendor/linslin/yii2-curl/.git/
+vendor/softark/yii2-dual-listbox/.git/
+web/assets/**
+web/import/**
+vendor/2amigos/yii2-multi-select-widget/.gitignore
+vendor/bower-asset/bootstrap-multiselect/.gitignore
+vendor/bower-asset/multiselect/.gitignore
+vendor/kartik-v/bootstrap-popover-x/.git/
+vendor/kartik-v/yii2-editable/.git/
+vendor/kartik-v/yii2-popover-x/.git/
+vendor/kartik-v/bootstrap-popover-x/.github/
+vendor/kartik-v/yii2-editable/.github/
+vendor/kartik-v/yii2-popover-x/.github/

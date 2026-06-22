@@ -1,0 +1,34 @@
+<?php
+
+namespace app\modules\inventory\models;
+
+/**
+ * This is the ActiveQuery class for [[TblMaterialDispatchTransaction]].
+ *
+ * @see TblMaterialDispatchTransaction
+ */
+class TblMaterialDispatchTransactionQuery extends \yii\db\ActiveQuery
+{
+    /*public function active()
+    {
+        return $this->andWhere('[[status]]=1');
+    }*/
+
+    /**
+     * {@inheritdoc}
+     * @return TblMaterialDispatchTransaction[]|array
+     */
+    public function all($db = null)
+    {
+        return parent::all($db);
+    }
+
+    /**
+     * {@inheritdoc}
+     * @return TblMaterialDispatchTransaction|array|null
+     */
+    public function one($db = null)
+    {
+        return parent::one($db);
+    }
+}
